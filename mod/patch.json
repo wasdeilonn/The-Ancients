@@ -364,7 +364,8 @@
             "rewards":[
                 {"population": 1}
             ],
-			"idx": -1
+			"idx": -1,
+            "prefab": true
 		},
         "anc_dial": {
 			"cost": 5,
@@ -389,7 +390,8 @@
                 {"population": 2}
             ],
 			"maxLevel": 8,
-			"idx": -1
+			"idx": -1,
+            "prefab": true
 		},
         "anc_powercollect": {
             "idx": -1,
@@ -414,47 +416,47 @@
     "commandType": {
         "dischargecommand": {
             "idx": -1,
-            "command": "TribeCollection.Ancients.DischargeCommand"
+            "command": "Ancients.DischargeCommand"
         },
         "unitlightningcommand": {
             "idx": -1,
-            "command": "TribeCollection.Ancients.UnitLightningCommand"
+            "command": "Ancients.UnitLightningCommand"
         }
     },
     "actionType": {
         "dischargeaction": {
             "idx": -1,
-            "action": "TribeCollection.Ancients.DischargeAction",
-            "reaction": "TribeCollection.Ancients.DischargeReaction"
+            "action": "Ancients.DischargeAction",
+            "reaction": "Ancients.DischargeReaction"
         },
         "chargeaction": {
             "idx": -1,
-            "action": "TribeCollection.Ancients.ChargeAction",
-            "reaction": "TribeCollection.Ancients.ChargeReaction"
+            "action": "Ancients.ChargeAction",
+            "reaction": "Ancients.ChargeReaction"
         },
         "improvementlightningaction": {
             "idx": -1,
-            "action": "TribeCollection.Ancients.ImprovementLightningAction",
-            "reaction": "TribeCollection.Ancients.ImprovementLightningReaction"
+            "action": "Ancients.ImprovementLightningAction",
+            "reaction": "Ancients.ImprovementLightningReaction"
         },
         "applyconductionaction": {
             "idx": -1,
-            "action": "TribeCollection.Ancients.ApplyConductionAction",
-            "reaction": "TribeCollection.Ancients.ApplyConductionReaction"
+            "action": "Ancients.ApplyConductionAction",
+            "reaction": "Ancients.ApplyConductionReaction"
         },
         "unitlightningaction": {
             "idx": -1,
-            "action": "TribeCollection.Ancients.UnitLightningAction",
-            "reaction": "TribeCollection.Ancients.UnitLightningReaction"
+            "action": "Ancients.UnitLightningAction",
+            "reaction": "Ancients.UnitLightningReaction"
         },
         "pushaction": {
             "idx": -1,
-            "action": "TribeCollection.Ancients.PushAction"
+            "action": "Ancients.PushAction"
         },
         "jumpstartaction": {
             "idx": -1,
-            "action": "TribeCollection.Ancients.JumpstartAction",
-            "reaction": "TribeCollection.Ancients.JumpstartReaction"
+            "action": "Ancients.JumpstartAction",
+            "reaction": "Ancients.JumpstartReaction"
         }
     },
     "sfx": {
