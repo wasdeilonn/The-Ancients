@@ -1,0 +1,20 @@
+{
+    "improvementType": "anc_rod",
+    "needsOutlines": false,
+    "visualParts": [
+        {
+            "defaultSpriteName": "ancrod",
+            "skinningLogic": "UseTribe",
+            "improvementSkinningLogic": "TileOwner",
+            "coordinates": [
+                0,
+                0.2
+            ],
+            "rotation": 0,
+            "tintable": false,
+            "levels": false,
+            "sortingOrderOverride": 0,
+            "outlineSortingOrderOverride": null
+        }
+    ]
+}

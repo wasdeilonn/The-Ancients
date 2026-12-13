@@ -1,0 +1,20 @@
+{
+    "improvementType": "anc_dial",
+    "needsOutlines": false,
+    "visualParts": [
+        {
+            "defaultSpriteName": "dial",
+            "skinningLogic": "UseTribe",
+            "improvementSkinningLogic": "TileOwner",
+            "coordinates": [
+                0,
+                0
+            ],
+            "rotation": 0,
+            "tintable": false,
+            "levels": true,
+            "sortingOrderOverride": 0,
+            "outlineSortingOrderOverride": null
+        }
+    ]
+}

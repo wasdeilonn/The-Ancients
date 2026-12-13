@@ -364,8 +364,7 @@
             "rewards":[
                 {"population": 1}
             ],
-			"idx": -1,
-            "prefab": true
+			"idx": -1
 		},
         "anc_dial": {
 			"cost": 5,
@@ -390,8 +389,7 @@
                 {"population": 2}
             ],
 			"maxLevel": 8,
-			"idx": -1,
-            "prefab": true
+			"idx": -1
 		},
         "anc_powercollect": {
             "idx": -1,
