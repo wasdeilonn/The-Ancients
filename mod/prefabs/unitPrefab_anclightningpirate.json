@@ -1,0 +1,53 @@
+{
+    "skinnedKey": {
+        "unitType": "anc_lightningpirate",
+        "tribeType": "none",
+        "skinType": "default"
+    },
+    "headPositionMarker": "headPosition",
+    "uiOverride": false,
+    "visualParts": [
+        {
+            "defaultSpriteName": "unit_dagger_head",
+            "skinningLogic": "UseTribe",
+            "improvementSkinningLogic": "TileOwner",
+            "coordinates": [
+                0.02,
+                0.07
+            ],
+            "rotation": 0,
+            "tintable": false,
+            "levels": false,
+            "sortingOrderOverride": 2,
+            "outlineSortingOrderOverride": null
+        },
+        {
+            "defaultSpriteName": "unit_pirate_ship",
+            "skinningLogic": "UseTribe",
+            "improvementSkinningLogic": "TileOwner",
+            "coordinates": [
+                0,
+                0.17
+            ],
+            "rotation": 0,
+            "tintable": false,
+            "levels": false,
+            "sortingOrderOverride": 1,
+            "outlineSortingOrderOverride": -1
+        },
+        {
+            "defaultSpriteName": "unit_pirate_ship_tint",
+            "skinningLogic": "UseTribe",
+            "improvementSkinningLogic": "TileOwner",
+            "coordinates": [
+                0,
+                0.17
+            ],
+            "rotation": 0,
+            "tintable": true,
+            "levels": false,
+            "sortingOrderOverride": 2,
+            "outlineSortingOrderOverride": -1
+        }
+    ]
+}
