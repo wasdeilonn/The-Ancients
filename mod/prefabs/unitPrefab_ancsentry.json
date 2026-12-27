@@ -50,7 +50,7 @@
             "outlineSortingOrderOverride": -1
         },
         {
-            "defaultSpriteName": "weapon_sentry",
+            "defaultSpriteName": "weapon_sentrywand",
             "skinningLogic": "UseTribe",
             "improvementSkinningLogic": "TileOwner",
             "coordinates": [

@@ -18,7 +18,7 @@
 			"rotation": 0,
 			"tintable": false,
 			"levels": false,
-			"sortingOrderOverride": 1,
+			"sortingOrderOverride": 0,
 			"outlineSortingOrderOverride": -1
         },
         {
@@ -32,7 +32,7 @@
 			"rotation": 0,
 			"tintable": true,
 			"levels": false,
-			"sortingOrderOverride": 0,
+			"sortingOrderOverride": 1,
 			"outlineSortingOrderOverride": -1
         },
         {

@@ -22,7 +22,7 @@
             "outlineSortingOrderOverride": null
         },
         {
-            "defaultSpriteName": "unit_pirate_ship",
+            "defaultSpriteName": "unit_lightningpirate_ship",
             "skinningLogic": "UseTribe",
             "improvementSkinningLogic": "TileOwner",
             "coordinates": [
@@ -36,7 +36,7 @@
             "outlineSortingOrderOverride": -1
         },
         {
-            "defaultSpriteName": "unit_pirate_ship_tint",
+            "defaultSpriteName": "unit_lightningpirate_ship_tint",
             "skinningLogic": "UseTribe",
             "improvementSkinningLogic": "TileOwner",
             "coordinates": [
@@ -47,6 +47,20 @@
             "tintable": true,
             "levels": false,
             "sortingOrderOverride": 2,
+            "outlineSortingOrderOverride": -1
+        },
+        {
+            "defaultSpriteName": "weapon_lightningdagger",
+            "skinningLogic": "UseTribe",
+            "improvementSkinningLogic": "TileOwner",
+            "coordinates": [
+                -0.0612,
+                0.1118
+            ],
+            "rotation": 0,
+            "tintable": false,
+            "levels": false,
+            "sortingOrderOverride": 3,
             "outlineSortingOrderOverride": -1
         }
     ]

@@ -18,7 +18,7 @@
             "rotation": 0,
             "tintable": false,
             "levels": false,
-            "sortingOrderOverride": 2,
+            "sortingOrderOverride": 3,
             "outlineSortingOrderOverride": -1
         },
         {
@@ -32,7 +32,7 @@
             "rotation": 0,
             "tintable": false,
             "levels": false,
-            "sortingOrderOverride": 1,
+            "sortingOrderOverride": 2,
             "outlineSortingOrderOverride": -1
         },
         {
@@ -46,11 +46,11 @@
             "rotation": 0,
             "tintable": true,
             "levels": false,
-            "sortingOrderOverride": 0,
+            "sortingOrderOverride": 1,
             "outlineSortingOrderOverride": -1
         },
         {
-            "defaultSpriteName": "weapon_accumulator",
+            "defaultSpriteName": "weapon_backtank",
             "skinningLogic": "UseTribe",
             "improvementSkinningLogic": "TileOwner",
             "coordinates": [
@@ -60,7 +60,7 @@
             "rotation": 0,
             "tintable": false,
             "levels": false,
-            "sortingOrderOverride": 3,
+            "sortingOrderOverride": 0,
             "outlineSortingOrderOverride": -1
         },
         {
