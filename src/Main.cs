@@ -18,6 +18,7 @@ public static class Main
         logger.LogMessage("bitch");
         modLogger = logger;
 
+        Harmony.CreateAndPatchAll(typeof(Main));
         Harmony.CreateAndPatchAll(typeof(ChargeUI));
         Harmony.CreateAndPatchAll(typeof(Glow));
         Harmony.CreateAndPatchAll(typeof(House));

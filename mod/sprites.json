@@ -92,6 +92,14 @@
         "pixelsPerUnit": 1024,
         "pivot": [0.15, 0.35]
     },
+    "weapon_sentrywand": {
+        "pixelsPerUnit": 1500,
+        "pivot": [0.6, 0.3]
+    },
+    "weapon_sentrywand_outline": {
+        "pixelsPerUnit": 1500,
+        "pivot": [0.6, 0.3]
+    },
 
     "anc_rod__": {
         "pivot": [0.5, 0.15]
