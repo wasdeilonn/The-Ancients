@@ -100,6 +100,14 @@
         "pixelsPerUnit": 1500,
         "pivot": [0.6, 0.3]
     },
+    "weapon_backtank": {
+        "pixelsPerUnit": 1024,
+        "pivot": [0.5, 0.5]
+    },
+    "weapon_backtank_outline": {
+        "pixelsPerUnit": 1024,
+        "pivot": [0.5, 0.5]
+    },
 
     "anc_rod__": {
         "pivot": [0.5, 0.15]
