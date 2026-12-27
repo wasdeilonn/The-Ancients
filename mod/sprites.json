@@ -108,6 +108,18 @@
         "pixelsPerUnit": 1024,
         "pivot": [0.5, 0.5]
     },
+    "unit_lightningpirate_ship": {
+        "pixelsPerUnit": 600,
+        "pivot": [0.52, 0.6]
+    },
+    "unit_lightningpirate_ship_outline": {
+        "pixelsPerUnit": 600,
+        "pivot": [0.52, 0.6]
+    },
+    "unit_lightningpirate_ship_tint": {
+        "pixelsPerUnit": 600,
+        "pivot": [0.52, 0.6]
+    },
 
     "anc_rod__": {
         "pivot": [0.5, 0.15]

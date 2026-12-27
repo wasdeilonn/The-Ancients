@@ -46,7 +46,7 @@
             "rotation": 0,
             "tintable": true,
             "levels": false,
-            "sortingOrderOverride": 2,
+            "sortingOrderOverride": 0,
             "outlineSortingOrderOverride": -1
         },
         {
@@ -54,8 +54,8 @@
             "skinningLogic": "UseTribe",
             "improvementSkinningLogic": "TileOwner",
             "coordinates": [
-                -0.0612,
-                0.1118
+                -0.07,
+                0
             ],
             "rotation": 0,
             "tintable": false,
